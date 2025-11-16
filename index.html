@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Product Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="themeToggle" class="btn">🌙 Dark Mode</button>
+    <header class="header">
+        <h1>Mini Product Dashboard</h1>
+        <button id="resetBtn" class="btn">Reset</button>
+    </header>
+
+    <section class="controls">
+        <input type="text" id="searchInput" placeholder="Search products...">
+        
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+        </select>
+
+        <select id="sortFilter">
+            <option value="default">Sort: Default</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+    </section>
+
+    <div id="productCount" class="summary"></div>
+
+    <div id="productGrid" class="grid"></div>
+
+   
+    <div id="modal" class="modal hidden">
+        <div class="modal-box">
+            <button id="closeModal" class="modal-close">✕</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

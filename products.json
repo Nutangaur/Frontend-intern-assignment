@@ -1,0 +1,12 @@
+[
+  {"id":1,"title":"Faux Leather Jacket","price":49.99,"description":"Stylish jacket for casual wear.","category":"men's clothing","image":"https://via.placeholder.com/300?text=Jacket"},
+  {"id":2,"title":"Running Shoes","price":69.99,"description":"Comfortable running shoes.","category":"men's clothing","image":"https://via.placeholder.com/300?text=Shoes"},
+  {"id":3,"title":"Classic Watch","price":129.99,"description":"Elegant wristwatch.","category":"accessories","image":"https://via.placeholder.com/300?text=Watch"},
+  {"id":4,"title":"Wireless Headphones","price":89.99,"description":"Noise-cancelling headphones.","category":"electronics","image":"https://via.placeholder.com/300?text=Headphones"},
+  {"id":5,"title":"Bluetooth Speaker","price":39.99,"description":"Portable speaker with deep bass.","category":"electronics","image":"https://via.placeholder.com/300?text=Speaker"},
+  {"id":6,"title":"Gold Necklace","price":199.99,"description":"Fancy necklace.","category":"jewelery","image":"https://via.placeholder.com/300?text=Necklace"},
+  {"id":7,"title":"Silver Ring","price":59.99,"description":"Elegant ring.","category":"jewelery","image":"https://via.placeholder.com/300?text=Ring"},
+  {"id":8,"title":"Women Blouse","price":29.99,"description":"Comfortable blouse for women.","category":"women's clothing","image":"https://via.placeholder.com/300?text=Blouse"},
+  {"id":9,"title":"Sunglasses","price":19.99,"description":"UV protection sunglasses.","category":"accessories","image":"https://via.placeholder.com/300?text=Sunglasses"},
+  {"id":10,"title":"Yoga Mat","price":29.99,"description":"Non-slip yoga mat.","category":"fitness","image":"https://via.placeholder.com/300?text=Yoga+Mat"}
+]
